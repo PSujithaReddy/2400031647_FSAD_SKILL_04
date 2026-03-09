@@ -1,39 +1,30 @@
 package com.example;
 
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
 
 @Component
 public class Student {
 
-    private long studentId;
+    private long id;
     private String name;
-    private String course;
-    private int year;
+    private String gender;
 
-    // Default constructor
-    public Student() {}
+    @Autowired
+    private Certification certification;
 
-    // Setters
-    public void setStudentId(long studentId) {
-        this.studentId = studentId;
-    }
-
-    public void setName(String name) {
-        this.name = name;
-    }
-
-    public void setCourse(String course) {
-        this.course = course;
-    }
-
-    public void setYear(int year) {
-        this.year = year;
+    public Student() {
+        this.id = 2400031647L;
+        this.name = "Sujitha";
+        this.gender = "Female";
     }
 
     public void display() {
-        System.out.println("Student ID: " + studentId);
+
+        System.out.println("Student ID: " + id);
         System.out.println("Name: " + name);
-        System.out.println("Course: " + course);
-        System.out.println("Year: " + year);
+        System.out.println("Gender: " + gender);
+
+        certification.display();
     }
 }

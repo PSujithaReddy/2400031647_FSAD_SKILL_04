@@ -12,12 +12,6 @@ public class MainAnnotation {
 
         Student student = context.getBean(Student.class);
 
-        // Manually setting values
-        student.setStudentId(2400031647L);
-        student.setName("Sujitha Reddy Puchalapalli");
-        student.setCourse("CSE");
-        student.setYear(2);
-
         student.display();
     }
 }
